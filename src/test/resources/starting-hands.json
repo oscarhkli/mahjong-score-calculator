@@ -1,0 +1,875 @@
+[
+  {
+    "source": "MahjongApiComponentTest#1",
+    "request": {
+      "handTiles": [
+        "D1",
+        "D1",
+        "D1",
+        "D2",
+        "D2",
+        "D2",
+        "D3",
+        "D3",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D9",
+        "D9"
+      ],
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "WEST"
+      }
+    }
+  },
+  {
+    "source": "MahjongApiComponentTest#2",
+    "request": {
+      "handTiles": [
+        "D9",
+        "D9"
+      ],
+      "exposedMelds": {
+        "chows": [
+          "D1",
+          "D3"
+        ],
+        "pongs": [
+          "D5",
+          "D6"
+        ]
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "WEST"
+      }
+    }
+  },
+  {
+    "source": "MahjongApiComponentTest#3",
+    "request": {
+      "handTiles": [
+        "D9",
+        "D9"
+      ],
+      "exposedMelds": {
+        "chows": [
+          "D1",
+          "D3"
+        ],
+        "pongs": [
+          "D5",
+          "D6"
+        ]
+      },
+      "bonusTiles": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "WEST"
+      }
+    }
+  },
+  {
+    "source": "MahjongApiComponentTest#4",
+    "request": {
+      "handTiles": [
+        "D1",
+        "D1",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D9",
+        "D9",
+        "D9"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": []
+      },
+      "bonusTiles": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "WEST"
+      }
+    }
+  },
+  {
+    "source": "MahjongApiComponentTest#5",
+    "request": {
+      "handTiles": [
+        "D7",
+        "D8",
+        "B5",
+        "B6",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "WEST",
+        "EAST",
+        "RED",
+        "GREEN",
+        "GREEN"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": []
+      },
+      "bonusTiles": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "WEST"
+      }
+    }
+  },
+  {
+    "source": "added: winds",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "EAST",
+        "EAST",
+        "EAST",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: one dragon",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "RED",
+        "RED",
+        "RED",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: own flower",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [
+        "F1"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: all flowers",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: flower hands",
+    "request": {
+      "handTiles": [],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: great flowers",
+    "request": {
+      "handTiles": [],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: self pick",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": true,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: self triplets",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C1",
+        "C1",
+        "C5",
+        "C5",
+        "C5",
+        "D2",
+        "D2",
+        "D2",
+        "B7",
+        "B7",
+        "B7",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": true,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: last catch",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": true,
+        "isWinByLastCatch": true,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: robbing kong",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": true,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: win by kong",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": [
+          "B9"
+        ]
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": true,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": true,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: double kong",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": [
+          "B9",
+          "D9"
+        ]
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": true,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": true
+      }
+    }
+  },
+  {
+    "source": "added: chicken",
+    "request": {
+      "handTiles": [
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D1",
+        "D1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B5"
+      ],
+      "exposedMelds": {
+        "chows": [
+          "C1"
+        ],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [
+        "F2"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: trick",
+    "request": {
+      "handTiles": [
+        "C1",
+        "C3",
+        "C5",
+        "C7",
+        "C9",
+        "B1",
+        "B3",
+        "B5",
+        "B7",
+        "B9",
+        "D1",
+        "D3",
+        "D5",
+        "D7"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: null eye",
+    "request": {
+      "handTiles": [
+        "D5",
+        "D5",
+        "D5",
+        "D6",
+        "D6",
+        "D7",
+        "D7",
+        "D7",
+        "D7",
+        "D8",
+        "D8",
+        "D8",
+        "D8",
+        "D9"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: missed all one suit",
+    "request": {
+      "handTiles": [
+        "D6",
+        "D6",
+        "D6",
+        "D7",
+        "D7",
+        "D7",
+        "D8",
+        "D8",
+        "D8",
+        "D8",
+        "D9",
+        "D9",
+        "D9",
+        "D9"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: missed mixed one suit",
+    "request": {
+      "handTiles": [
+        "D6",
+        "D6",
+        "D6",
+        "D7",
+        "D8",
+        "D8",
+        "D8",
+        "D9",
+        "D9",
+        "D9",
+        "D9",
+        "SOUTH",
+        "SOUTH",
+        "SOUTH"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: orphans with flower",
+    "request": {
+      "handTiles": [
+        "D1",
+        "D1",
+        "D1",
+        "D9",
+        "D9",
+        "D9",
+        "B1",
+        "B1",
+        "B1",
+        "B9",
+        "B9",
+        "B9",
+        "C1",
+        "C1"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [
+        "F1"
+      ],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  },
+  {
+    "source": "added: nine gates",
+    "request": {
+      "handTiles": [
+        "D1",
+        "D1",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D9",
+        "D9",
+        "D9"
+      ],
+      "exposedMelds": {
+        "chows": [],
+        "pongs": [],
+        "kongs": []
+      },
+      "bonusTiles": [],
+      "wind": {
+        "prevailing": "EAST",
+        "seat": "EAST"
+      },
+      "winningConditions": {
+        "isSelfPick": false,
+        "isWinByLastCatch": false,
+        "isRobbingKong": false,
+        "isWinByKong": false,
+        "isWinByDoubleKong": false
+      }
+    }
+  }
+]
