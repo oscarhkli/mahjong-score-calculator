@@ -94,10 +94,21 @@ class ExpectedResultsExport {
           candidatesNode(meldsFactory.construct(setType, counts, exposed(row[2], row[3], row[4]))));
     }
 
+    var patterns = mapper.createArrayNode();
+    for (var type : WinningHandType.values()) {
+      patterns
+          .addObject()
+          .put("type", type.name())
+          .put("name", type.getWinningHandName())
+          .put("faans", type.getScore())
+          .put("limitHand", type.isLimitHand());
+    }
+
     var dir = Files.createDirectories(Path.of("target/expected-results"));
     var writer = mapper.writerWithDefaultPrettyPrinter();
     writer.writeValue(dir.resolve("hands.json").toFile(), hands);
     writer.writeValue(dir.resolve("groupings.json").toFile(), groupings);
+    writer.writeValue(dir.resolve("patterns.json").toFile(), patterns);
   }
 
   @SuppressWarnings("unchecked")
